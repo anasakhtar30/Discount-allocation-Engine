@@ -1,0 +1,49 @@
+{
+  "allocations": [
+    {
+      "id": "A1",
+      "assignedDiscount": 1486,
+      "justification": "Top performer with excellent contribution"
+    },
+    {
+      "id": "A2",
+      "assignedDiscount": 1288,
+      "justification": "Top performer with excellent contribution"
+    },
+    {
+      "id": "A3",
+      "assignedDiscount": 1194,
+      "justification": "Consistently strong with room to grow"
+    },
+    {
+      "id": "A4",
+      "assignedDiscount": 1135,
+      "justification": "Consistently strong with room to grow"
+    },
+    {
+      "id": "A5",
+      "assignedDiscount": 1080,
+      "justification": "Consistently strong with room to grow"
+    },
+    {
+      "id": "A6",
+      "assignedDiscount": 1038,
+      "justification": "Consistently strong with room to grow"
+    },
+    {
+      "id": "A7",
+      "assignedDiscount": 1000,
+      "justification": "Consistently strong with room to grow"
+    },
+    {
+      "id": "A8",
+      "assignedDiscount": 1000,
+      "justification": "Moderate performance and improving trajectory"
+    },
+    {
+      "id": "A9",
+      "assignedDiscount": 1000,
+      "justification": "Moderate performance and improving trajectory"
+    }
+  ]
+}

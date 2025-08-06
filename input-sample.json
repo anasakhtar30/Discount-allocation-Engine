@@ -1,0 +1,70 @@
+{
+  "siteKitty": 10000,
+  "minPerAgent": 1000,
+  "maxPerAgent": 2000,
+  "salesAgents": [
+    {
+      "id": "A1",
+      "performanceScore": 95,
+      "seniorityMonths": 24,
+      "targetAchievedPercent": 98,
+      "activeClients": 18
+    },
+    {
+      "id": "A2",
+      "performanceScore": 85,
+      "seniorityMonths": 18,
+      "targetAchievedPercent": 90,
+      "activeClients": 15
+    },
+    {
+      "id": "A3",
+      "performanceScore": 82,
+      "seniorityMonths": 14,
+      "targetAchievedPercent": 88,
+      "activeClients": 13
+    },
+    {
+      "id": "A4",
+      "performanceScore": 80,
+      "seniorityMonths": 12,
+      "targetAchievedPercent": 85,
+      "activeClients": 12
+    },
+    {
+      "id": "A5",
+      "performanceScore": 78,
+      "seniorityMonths": 10,
+      "targetAchievedPercent": 83,
+      "activeClients": 11
+    },
+    {
+      "id": "A6",
+      "performanceScore": 76,
+      "seniorityMonths": 8,
+      "targetAchievedPercent": 82,
+      "activeClients": 11
+    },
+    {
+      "id": "A7",
+      "performanceScore": 74,
+      "seniorityMonths": 6,
+      "targetAchievedPercent": 80,
+      "activeClients": 10
+    },
+    {
+      "id": "A8",
+      "performanceScore": 72,
+      "seniorityMonths": 5,
+      "targetAchievedPercent": 78,
+      "activeClients": 9
+    },
+    {
+      "id": "A9",
+      "performanceScore": 68,
+      "seniorityMonths": 4,
+      "targetAchievedPercent": 70,
+      "activeClients": 7
+    }
+  ]
+}
